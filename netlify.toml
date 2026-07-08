@@ -1,3 +1,7 @@
+# Pin Node 18 so the UI-configured @netlify/plugin-lighthouse (needs <20) can build.
+[build.environment]
+  NODE_VERSION = "18"
+
 # Site retired — permanently redirect every path to bizznest.org.
 # 301 tells search engines to transfer ranking and drop the old netlify URL.
 [[redirects]]
