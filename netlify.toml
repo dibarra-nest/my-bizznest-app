@@ -1,1 +1,7 @@
-
+# Site retired — permanently redirect every path to bizznest.org.
+# 301 tells search engines to transfer ranking and drop the old netlify URL.
+[[redirects]]
+  from = "/*"
+  to = "https://bizznest.org/:splat"
+  status = 301
+  force = true
